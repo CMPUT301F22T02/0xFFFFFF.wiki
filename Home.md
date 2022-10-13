@@ -1,4 +1,4 @@
-Welcome to the 0xFFFFFF wiki!
+Welcome to the Well-Fed wiki!
 
 [Project Problem Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=6332633)
 

@@ -1,3 +1,9 @@
+# This wiki is deprecated!
+Please click the link below to see our new wiki:
+https://github.com/CMPUT301F22T02/well-fed/wiki
+
+# Deprecated Wiki
+
 # Product Backlog
 
 This page contains all of the user stories planned to be added to 0xFFFFFF, sorted by highest risk level and story points. Future plans for implementing user stories (eg. in progress and planned updates) will be maintained on their own separate wiki pages.

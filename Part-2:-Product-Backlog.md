@@ -1,4 +1,5 @@
 # This wiki is deprecated!
+
 Please click the link below to see our new wiki:
 https://github.com/CMPUT301F22T02/well-fed/wiki
 
